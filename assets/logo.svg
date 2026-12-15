@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="ARA 909 Raciocínio — lousa verde com o símbolo portanto desenhado a giz">
+  <rect x="6" y="10" width="180" height="150" rx="8" fill="#6b4a2b"/>
+  <rect x="6" y="10" width="180" height="14" rx="7" fill="#8a653c"/>
+  <rect x="18" y="22" width="156" height="126" fill="#234233"/>
+  <rect x="18" y="22" width="156" height="126" fill="none" stroke="#1a3327" stroke-width="3"/>
+  <ellipse cx="62" cy="58" rx="34" ry="16" fill="#f4f1e4" opacity="0.10"/>
+  <ellipse cx="132" cy="118" rx="40" ry="18" fill="#f4f1e4" opacity="0.08"/>
+  <!-- símbolo ∴ (portanto) a giz -->
+  <circle cx="96" cy="52" r="8" fill="#f4f1e4"/>
+  <circle cx="72" cy="96" r="8" fill="#f4f1e4"/>
+  <circle cx="120" cy="96" r="8" fill="#f4f1e4"/>
+  <text x="96" y="138" text-anchor="middle" font-family="'Segoe Print','Bradley Hand','Comic Sans MS',cursive" font-size="21" fill="#f2d492">909</text>
+  <!-- bandeja com giz e apagador -->
+  <rect x="2" y="160" width="188" height="16" rx="5" fill="#8a653c"/>
+  <rect x="2" y="160" width="188" height="6" rx="3" fill="#966f42"/>
+  <rect x="34" y="164" width="42" height="7" rx="3.5" fill="#f7f4e6" transform="rotate(-3 55 167)"/>
+  <rect x="118" y="156" width="48" height="13" rx="2" fill="#7a5f3d"/>
+  <rect x="118" y="165" width="48" height="4" fill="#2e2a26"/>
+</svg>
