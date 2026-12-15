@@ -1,0 +1,11 @@
+# ARA 909 Raciocínio — fórmulas da demonstração (uma por linha, chave: fórmula).
+# Conectivos aceitos: ! ~/¬  &/∧  |/∨  ->/→  <->/↔  e parênteses.
+# Premissas são separadas por ponto e vírgula.
+modus-ponens: ((P -> Q) & P) -> Q
+contingente: P -> Q
+contradicao: P & !P
+sat: (P | Q) & (!P | R) & (!Q | !R) & (P | !R)
+valida-premissas: P -> Q ; P
+valida-conclusao: Q
+invalida-premissas: P -> Q ; Q
+invalida-conclusao: P
